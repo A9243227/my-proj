@@ -1,1 +1,1 @@
-print("TKR101加油")
+print("TKR101加油!!")
